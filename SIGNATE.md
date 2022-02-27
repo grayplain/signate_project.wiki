@@ -1,1 +1,5 @@
-Welcome to the signate_project wiki!
+[鋳造製品の欠陥検出](https://signate.jp/competitions/406/data)
+画像データをうまく扱えない。やったことは下記の通り。
+* 250枚の元画像を4400枚まで水増し
+* グレースケール化
+* CANNY フィルタ適用(これは逆に精度が落ちた。)
